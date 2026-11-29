@@ -321,7 +321,8 @@ impl Backend for TursoBackend {
         database_options: Vec<(String, OptionValue)>,
         connection_options: Vec<(String, OptionValue)>,
     ) -> Result<Box<dyn BackendConnection>> {
-        let entry = self.targets.get(&target.driver).ok_or_else(|| {
+        let name = target.driver.as_deref().unwrap_or_default();
+        let entry = self.targets.get(name).ok_or_else(|| {
             Error::with_message_and_status("The target is not configured", Status::NotFound)
         })?;
         let database = self.database_for(entry, database_options)?;
@@ -331,7 +332,7 @@ impl Backend for TursoBackend {
         for (key, value) in connection_options {
             connection.set_option(&key, value)?;
         }
-        tracing::debug!(target = %target.driver, "connection opened");
+        tracing::debug!(target = %name, "connection opened");
         Ok(Box::new(connection))
     }
 }

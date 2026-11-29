@@ -199,7 +199,8 @@ impl Config {
             .iter()
             .map(|(name, target)| {
                 let target = TargetConfig {
-                    driver: name.clone(),
+                    driver: Some(name.clone()),
+                    profile: None,
                     entrypoint: None,
                     database_options: Vec::new(),
                     connection_options: Vec::new(),
@@ -221,6 +222,7 @@ impl Config {
             auth: self.auth.clone(),
             tcp: self.tcp.clone(),
             iroh: None,
+            external_storage: None,
             targets,
         }
     }
@@ -305,7 +307,7 @@ mod tests {
             TransactionMode::Deferred
         );
         let grainlift = config.grainlift();
-        assert_eq!(grainlift.targets["cloud"].driver, "cloud");
+        assert_eq!(grainlift.targets["cloud"].driver.as_deref(), Some("cloud"));
         assert!(
             grainlift.targets["cloud"]
                 .allowed_client_database_options

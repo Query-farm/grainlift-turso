@@ -18,7 +18,8 @@ use grainlift_server::config::TargetConfig;
 
 fn target() -> TargetConfig {
     TargetConfig {
-        driver: grainlift_turso::DEV_TARGET.into(),
+        driver: Some(grainlift_turso::DEV_TARGET.into()),
+        profile: None,
         entrypoint: None,
         database_options: Vec::new(),
         connection_options: Vec::new(),

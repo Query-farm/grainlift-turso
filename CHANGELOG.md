@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here.
 
+## 0.2.0 (2026-11-29)
+
+- Grainlift 0.7.0 and vgi-rpc 0.33.1: VGI-RPC protocol 3.4 (protocol version
+  negotiation, upload URLs bound to one body). Clients need a Grainlift 0.7.0
+  driver for requests large enough to go through object storage.
+- Arrow 59, matching Grainlift and vgi-rpc.
+
 ## 0.1.0 (2026-10-02)
 
 The first release: a Grainlift ADBC service for Turso databases.

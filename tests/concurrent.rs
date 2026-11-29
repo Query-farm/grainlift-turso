@@ -35,7 +35,8 @@ fn unique() -> String {
 
 fn target() -> TargetConfig {
     TargetConfig {
-        driver: DEV_TARGET.into(),
+        driver: Some(DEV_TARGET.into()),
+        profile: None,
         entrypoint: None,
         database_options: Vec::new(),
         connection_options: Vec::new(),
