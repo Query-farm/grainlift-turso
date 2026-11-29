@@ -25,7 +25,7 @@
 <p align="center">
   <a href="https://github.com/Query-farm/grainlift-turso/actions/workflows/ci.yml"><img src="https://github.com/Query-farm/grainlift-turso/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache-2.0"></a>
-  <a href="https://github.com/Query-farm/grainlift"><img src="https://img.shields.io/badge/Grainlift-0.4.2-2f7d32.svg" alt="Grainlift 0.4.2"></a>
+  <a href="https://github.com/Query-farm/grainlift"><img src="https://img.shields.io/badge/Grainlift-0.7.0-2f7d32.svg" alt="Grainlift 0.7.0"></a>
 </p>
 
 ---

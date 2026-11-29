@@ -21,7 +21,7 @@ cargo clippy --all-targets --locked -- -D warnings
 GRAINLIFT_DRIVER=/path/to/libadbc_driver_grainlift.dylib cargo test --locked
 ```
 
-`grainlift-server` is pinned to the `v0.4.2` revision of
+`grainlift-server` is pinned to the `v0.7.0` revision of
 [Query-farm/grainlift](https://github.com/Query-farm/grainlift), and the native
 driver must come from the same revision, since the protocol versions must
 match. Never commit a path override for a local checkout.
